@@ -6,7 +6,7 @@ In order to keep the README.md file somewhat succinct, I've avoided in-depth exp
 
 A breakdown of the Koji CLI command plugin interface, its features and quirks, and why it's necessary to install using `--root=/`
 
-Page [KojiCLIPlugins]
+Page <KojiCLIPlugins>
 
 ## Koji Smoky Dingo Meta Plugin
 
