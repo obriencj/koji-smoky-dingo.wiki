@@ -6,16 +6,16 @@ In order to keep the README.md file somewhat succinct, I've avoided in-depth exp
 
 A breakdown of the Koji CLI command plugin interface, its features and quirks, and why it's necessary to install using `--root=/`
 
-Page <KojiCLIPlugins>
+Page [[Koji CLI Plugins]]
 
 ## Koji Smoky Dingo Meta Plugin
 
 How and why Koji Smoky Dingo provides a python entry_points interface on top of the Koji CLI plugin interface, and what the features are.
 
-Page [SmokyDingoMetaPlugin]
+Page [[Entry Point Meta Plugin]]
 
 ## Koji Smoky Dingo Plugin Commands
 
 An index of all the commands that come with Koji Smoky Dingo, and some tips on how to use them effectively.
 
-Page [SmokyDingoCommands]
+Page [[Smoky Dingo Commands]]
