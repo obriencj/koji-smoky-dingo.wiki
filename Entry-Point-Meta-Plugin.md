@@ -1,0 +1,1 @@
+Koji CLI plugin which defers to an entry_point query to load additional commands.
